@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en-AU">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f6f7fb" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b0f17" media="(prefers-color-scheme: dark)" />
+    <meta name="description" content="vroom is your digital garage: add cars, start and park them, and find any of them in a second." />
+    <meta property="og:title" content="vroom: your digital garage" />
+    <meta property="og:description" content="Add cars, start and park them, search, sort and filter. Saved in your browser." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/png" href="/vroom.png" />
+    <title>vroom: your digital garage</title>
+    <script>
+      try {
+        var t = localStorage.getItem('vroom:theme')
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t)
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>vroom needs JavaScript. Please enable it and reload.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
