@@ -2,7 +2,7 @@
 
 **Your digital garage.** Add the cars you own, drive or dream about, start them up, park them, and find any of them in a second.
 
-**Live:** https://vroom-leoelicos.vercel.app (see the repo homepage link for the current address)
+**Live:** https://vroom-nine-rho.vercel.app
 
 vroom began in March 2023 as a Create React App exercise in Redux (`ADD_CAR`, `START_CAR`, `STOP_CAR`), with Ant Design and a Heroku deploy that no longer exists. The 2026 rebuild keeps the idea, the original reducer actions and the two original sample cars (a 2008 Honda Civic and a 2021 Tesla Model Y), and replaces everything else.
 
